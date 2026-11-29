@@ -1,0 +1,1332 @@
+:root{--navy:#12355b;--navy2:#0b2545;--blue:#2f80ed;--sky:#eaf3ff;--green:#198754;--red:#dc3545;--amber:#f59e0b;--ink:#172033;--muted:#667085;--line:#e4e7ec;--bg:#f5f7fb;--white:#fff;--radius:14px;--shadow:0 8px 24px rgba(16,24,40,.07)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:14px}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:258px;background:linear-gradient(180deg,var(--navy2),var(--navy));color:#fff;padding:24px 18px;overflow:auto}.brand{display:flex;gap:12px;align-items:center;padding:0 8px 24px;border-bottom:1px solid rgba(255,255,255,.14)}.brand-mark{width:42px;height:42px;border-radius:12px;background:#fff;color:var(--navy);display:grid;place-items:center;font-weight:800}.brand-title{font-size:16px;font-weight:800}.brand-sub{font-size:11px;opacity:.72;margin-top:3px}.nav-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:.55;padding:22px 12px 8px}.nav-item{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:10px;color:rgba(255,255,255,.82);margin:2px 0}.nav-item:hover,.nav-item.active{background:rgba(255,255,255,.13);color:#fff}.nav-icon{width:22px;text-align:center}.main{margin-left:258px}.topbar{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;z-index:10}.page{padding:28px;max-width:1500px;margin:auto}.page-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}.page-title{font-size:25px;margin:0 0 4px;font-weight:800;color:var(--navy2)}.page-subtitle{color:var(--muted);margin:0}.user-box{display:flex;align-items:center;gap:10px}.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--sky);color:var(--navy);font-weight:800}.role{font-size:12px;color:var(--muted);text-transform:capitalize}.grid{display:grid;gap:18px}.grid-5{grid-template-columns:repeat(5,minmax(0,1fr))}.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.card-body{padding:20px}.stat{display:flex;align-items:center;justify-content:space-between}.stat-value{font-size:28px;font-weight:800;color:var(--navy2);margin-top:6px}.stat-label{color:var(--muted);font-size:12px}.stat-icon{width:48px;height:48px;border-radius:14px;background:var(--sky);display:grid;place-items:center;font-size:22px}.card-head{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.card-title{font-size:16px;font-weight:750;margin:0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:9px;padding:9px 14px;cursor:pointer;font-weight:650;background:#fff;transition:.15s}.btn:hover{transform:translateY(-1px)}.btn-primary{background:var(--blue);color:#fff}.btn-secondary{border-color:var(--line);color:var(--ink)}.btn-danger{background:#fff1f2;border-color:#fecdd3;color:#be123c}.btn-success{background:var(--green);color:#fff}.btn-sm{padding:6px 10px;font-size:12px}.btn:disabled{opacity:.65;cursor:not-allowed;transform:none}.spinner{width:15px;height:15px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .65s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.table-wrap{overflow:auto}.table{width:100%;border-collapse:collapse}.table th{background:#f8fafc;color:#475467;font-size:12px;text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}.table td{padding:13px 14px;border-bottom:1px solid #eef0f3;vertical-align:middle}.table tr:last-child td{border-bottom:0}.table tbody tr:hover{background:#fbfcfe}.text-right{text-align:right!important}.text-center{text-align:center!important}.muted{color:var(--muted)}.badge{display:inline-flex;align-items:center;border-radius:999px;padding:4px 9px;font-size:11px;font-weight:700}.badge-green{background:#ecfdf3;color:#067647}.badge-red{background:#fff1f3;color:#c01048}.badge-amber{background:#fffaeb;color:#b54708}.badge-blue{background:#eff8ff;color:#175cd3}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.form-group{margin-bottom:16px}.form-group.full{grid-column:1/-1}.label{display:block;font-weight:650;margin-bottom:7px}.required:after{content:" *";color:var(--red)}.input,.select,.textarea{width:100%;border:1px solid #d0d5dd;border-radius:9px;padding:10px 12px;background:#fff;color:var(--ink);outline:none}.input:focus,.select:focus,.textarea:focus{border-color:#84adff;box-shadow:0 0 0 3px #eff4ff}.textarea{min-height:90px;resize:vertical}.help{font-size:12px;color:var(--muted);margin-top:5px}.filters{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.filters .form-group{margin:0;min-width:160px}.alert{padding:13px 15px;border-radius:10px;margin-bottom:18px;border:1px solid}.alert-success{background:#ecfdf3;border-color:#abefc6;color:#067647}.alert-danger{background:#fff1f3;border-color:#fecdd3;color:#c01048}.pagination{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-top:1px solid var(--line)}.empty{text-align:center;padding:44px 20px;color:var(--muted)}.actions{display:flex;gap:7px;justify-content:flex-end}.transaction-row{display:grid;grid-template-columns:minmax(240px,2fr) 120px 90px 42px;gap:10px;align-items:center;margin-bottom:10px}.info-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.info{background:#f8fafc;border:1px solid var(--line);padding:13px;border-radius:10px}.info-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.info-value{font-weight:700;margin-top:5px}.login-shell{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;background:#fff}.login-cover{background:linear-gradient(135deg,var(--navy2),#1e5a91);color:#fff;padding:8vw;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}.login-cover:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;background:rgba(255,255,255,.06);right:-120px;bottom:-140px}.login-cover h1{font-size:44px;line-height:1.1;margin:18px 0}.login-cover p{font-size:17px;line-height:1.6;opacity:.78;max-width:620px}.login-panel{display:grid;place-items:center;padding:40px}.login-card{width:min(420px,100%)}.login-title{font-size:28px;color:var(--navy2);margin-bottom:8px}.desktop-menu{display:none}.print-only{display:none}
+@media(max-width:1180px){.grid-5{grid-template-columns:repeat(3,1fr)}.info-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:840px){.sidebar{transform:translateX(-100%);z-index:50;transition:.2s}.sidebar.open{transform:none}.main{margin-left:0}.desktop-menu{display:inline-flex}.grid-5,.grid-2,.form-grid{grid-template-columns:1fr}.page{padding:18px}.topbar{padding:0 18px}.login-shell{grid-template-columns:1fr}.login-cover{display:none}.transaction-row{grid-template-columns:1fr 100px 42px}.transaction-row .stock-hint{display:none}.page-head{flex-direction:column}.info-grid{grid-template-columns:1fr}}@media print{body{background:#fff;font-size:11px}.sidebar,.topbar,.no-print,.btn,.filters{display:none!important}.main{margin:0}.page{padding:0;max-width:none}.card{box-shadow:none;border:0}.card-body{padding:0}.print-only{display:block}.table th,.table td{padding:6px;border:1px solid #999}.page-title{font-size:18px;text-align:center}.page-subtitle{text-align:center}.card-head{padding:8px 0}.badge{border:1px solid #999;background:#fff!important;color:#000!important}}
+
+
+/* =========================================================
+   LOGIN PAGE
+   REPLACEMENT UNTUK BLOK LOGIN LAMA
+========================================================= */
+
+.login-page{
+    background:#fff;
+}
+
+.login-shell{
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1.08fr .92fr;
+    background:#fff;
+}
+
+
+/* =========================================================
+   LEFT COVER
+========================================================= */
+
+.login-cover{
+    min-height:100vh;
+
+    position:relative;
+    overflow:hidden;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:58px 68px 42px;
+
+    color:#fff;
+
+    background:
+        radial-gradient(
+            circle at 12% 10%,
+            rgba(255,255,255,.11),
+            transparent 28%
+        ),
+        linear-gradient(
+            145deg,
+            var(--navy2) 0%,
+            var(--navy) 55%,
+            #1e5a91 100%
+        );
+}
+
+
+/* dekorasi lingkaran */
+
+.login-cover:before{
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+    height:450px;
+
+    right:-210px;
+    top:-210px;
+
+    border-radius:50%;
+
+    border:1px solid rgba(255,255,255,.09);
+}
+
+
+.login-cover:after{
+    content:"";
+
+    position:absolute;
+
+    width:430px;
+    height:430px;
+
+    right:-120px;
+    bottom:-140px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.05);
+}
+
+
+.login-cover-content,
+.cover-footer{
+    position:relative;
+    z-index:2;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.brand-logo-wrapper{
+    width:90px;
+    height:90px;
+
+    display:grid;
+    place-items:center;
+
+    padding:9px;
+
+    margin-bottom:36px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    box-shadow:
+        0 14px 35px rgba(0,0,0,.18);
+}
+
+
+.brand-logo{
+    display:block;
+
+    width:100%;
+    height:100%;
+
+    object-fit:contain;
+}
+
+
+/* =========================================================
+   BRAND LABEL
+========================================================= */
+
+.brand-label{
+    margin-bottom:15px;
+
+    font-size:11px;
+    font-weight:800;
+
+    letter-spacing:.15em;
+
+    text-transform:uppercase;
+
+    color:rgba(255,255,255,.62);
+}
+
+
+/* =========================================================
+   RUNNING TEXT
+========================================================= */
+
+.running-text-wrapper{
+    position:relative;
+
+    width:100%;
+
+    overflow:hidden;
+
+    white-space:nowrap;
+
+    margin:0 0 24px;
+
+    padding:7px 0 11px;
+}
+
+
+/* fade kiri kanan */
+
+.running-text-wrapper:before,
+.running-text-wrapper:after{
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    width:55px;
+    height:100%;
+
+    z-index:3;
+
+    pointer-events:none;
+}
+
+
+.running-text-wrapper:before{
+    left:0;
+
+    background:
+        linear-gradient(
+            to right,
+            rgba(11,37,69,1),
+            rgba(11,37,69,0)
+        );
+}
+
+
+.running-text-wrapper:after{
+    right:0;
+
+    background:
+        linear-gradient(
+            to left,
+            rgba(29,85,136,.95),
+            rgba(29,85,136,0)
+        );
+}
+
+
+/* teks berjalan */
+
+.running-text{
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    padding-left:100%;
+
+    font-size:clamp(38px,4vw,58px);
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    letter-spacing:-1.7px;
+
+    color:#fff;
+
+    animation:
+        inventoryRunningText
+        15s
+        linear
+        infinite;
+
+    will-change:transform;
+}
+
+
+.running-text span{
+    color:#fff;
+}
+
+
+.running-text strong{
+    color:#9ecfff;
+    font-weight:800;
+}
+
+
+@keyframes inventoryRunningText{
+
+    0%{
+        transform:translateX(0);
+    }
+
+    100%{
+        transform:translateX(-100%);
+    }
+
+}
+
+
+.running-text-wrapper:hover .running-text{
+    animation-play-state:paused;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.cover-description{
+    max-width:610px;
+
+    margin:0;
+
+    font-size:15px;
+
+    line-height:1.75;
+
+    color:rgba(255,255,255,.76);
+}
+
+
+/* =========================================================
+   FEATURE LIST
+========================================================= */
+
+.cover-features{
+    display:flex;
+
+    flex-direction:column;
+
+    gap:13px;
+
+    margin-top:30px;
+}
+
+
+.feature-item{
+    display:flex;
+
+    align-items:center;
+
+    gap:11px;
+
+    font-size:13px;
+
+    color:rgba(255,255,255,.88);
+}
+
+
+.feature-icon{
+    width:24px;
+    height:24px;
+
+    flex:0 0 24px;
+
+    display:grid;
+    place-items:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.13);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    font-size:11px;
+    font-weight:800;
+}
+
+
+.cover-footer{
+    margin-top:32px;
+
+    font-size:11px;
+
+    letter-spacing:.05em;
+
+    color:rgba(255,255,255,.48);
+}
+
+
+/* =========================================================
+   RIGHT LOGIN PANEL
+========================================================= */
+
+.login-panel{
+    min-height:100vh;
+
+    display:grid;
+    place-items:center;
+
+    padding:50px;
+
+    background:#fff;
+}
+
+
+.login-card{
+    width:min(425px,100%);
+}
+
+
+.mobile-logo{
+    display:none;
+}
+
+
+/* =========================================================
+   LOGIN HEADER
+========================================================= */
+
+.login-heading{
+    margin-bottom:29px;
+}
+
+
+.login-eyebrow{
+    display:block;
+
+    margin-bottom:10px;
+
+    color:var(--blue);
+
+    font-size:10px;
+    font-weight:800;
+
+    letter-spacing:.16em;
+
+    text-transform:uppercase;
+}
+
+
+.login-title{
+    margin:0 0 9px;
+
+    font-size:31px;
+
+    line-height:1.2;
+
+    font-weight:800;
+
+    color:var(--navy2);
+}
+
+
+.login-subtitle{
+    margin:0;
+
+    color:var(--muted);
+
+    font-size:13px;
+
+    line-height:1.65;
+}
+
+
+/* =========================================================
+   FORM LOGIN
+========================================================= */
+
+.login-form{
+    width:100%;
+}
+
+
+.login-form .form-group{
+    margin-bottom:19px;
+}
+
+
+.login-input-wrapper,
+.input-wrapper{
+    position:relative;
+}
+
+
+.login-input,
+.input-with-icon{
+    min-height:48px;
+
+    padding-left:43px;
+}
+
+
+.login-password-input,
+.input-password{
+    padding-right:48px;
+}
+
+
+/* =========================================================
+   INPUT ICON
+========================================================= */
+
+.login-input-icon,
+.input-icon{
+    position:absolute;
+
+    left:14px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    z-index:2;
+
+    width:18px;
+    height:18px;
+
+    display:grid;
+    place-items:center;
+
+    color:#98a2b3;
+
+    pointer-events:none;
+}
+
+
+.login-input-icon svg,
+.input-icon svg{
+    width:18px;
+    height:18px;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:1.8;
+
+    stroke-linecap:round;
+
+    stroke-linejoin:round;
+}
+
+
+/* =========================================================
+   PASSWORD TOGGLE
+========================================================= */
+
+.password-toggle{
+    position:absolute;
+
+    right:9px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:34px;
+    height:34px;
+
+    display:grid;
+    place-items:center;
+
+    padding:0;
+
+    border:0;
+
+    border-radius:7px;
+
+    background:transparent;
+
+    color:#98a2b3;
+
+    cursor:pointer;
+
+    transition:.15s;
+}
+
+
+.password-toggle:hover{
+    background:#f2f4f7;
+
+    color:var(--navy);
+}
+
+
+.password-toggle.active{
+    color:var(--blue);
+
+    background:var(--sky);
+}
+
+
+.password-toggle svg{
+    width:18px;
+    height:18px;
+
+    fill:none;
+
+    stroke:currentColor;
+
+    stroke-width:1.7;
+
+    stroke-linecap:round;
+
+    stroke-linejoin:round;
+}
+
+
+/* =========================================================
+   REMEMBER ME
+========================================================= */
+
+.login-options{
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:15px;
+
+    margin:3px 0 22px;
+}
+
+
+.remember-control{
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    cursor:pointer;
+
+    color:#475467;
+
+    font-size:13px;
+}
+
+
+.remember-control input{
+    width:16px;
+    height:16px;
+
+    margin:0;
+
+    accent-color:var(--blue);
+}
+
+
+.secure-login{
+    font-size:11px;
+
+    color:var(--muted);
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+========================================================= */
+
+.login-button{
+    width:100%;
+
+    min-height:49px;
+
+    padding:11px 16px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:9px;
+
+    box-shadow:
+        0 6px 16px rgba(47,128,237,.20);
+}
+
+
+.login-button:hover{
+    box-shadow:
+        0 9px 22px rgba(47,128,237,.25);
+}
+
+
+.button-arrow{
+    font-size:18px;
+
+    line-height:1;
+
+    transition:transform .18s ease;
+}
+
+
+.login-button:hover .button-arrow{
+    transform:translateX(4px);
+}
+
+
+/* =========================================================
+   ERROR LOGIN
+========================================================= */
+
+.login-alert{
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:11px;
+}
+
+
+.login-alert .alert-icon{
+    width:22px;
+    height:22px;
+
+    flex:0 0 22px;
+
+    display:grid;
+
+    place-items:center;
+
+    border-radius:50%;
+
+    background:var(--red);
+
+    color:#fff;
+
+    font-size:12px;
+
+    font-weight:800;
+}
+
+
+.login-alert .alert-content{
+    min-width:0;
+}
+
+
+.login-alert .alert-content strong{
+    display:block;
+
+    margin-bottom:3px;
+}
+
+
+.login-alert .alert-content p{
+    margin:0;
+
+    font-size:12px;
+
+    line-height:1.5;
+}
+
+
+/* =========================================================
+   LOGIN FOOTER
+========================================================= */
+
+.login-footer{
+    margin-top:27px;
+
+    text-align:center;
+}
+
+
+.footer-divider{
+    width:100%;
+    height:1px;
+
+    margin-bottom:18px;
+
+    background:var(--line);
+}
+
+
+.login-footer p{
+    margin:0;
+
+    color:var(--muted);
+
+    font-size:12px;
+
+    line-height:1.6;
+
+    font-weight:650;
+}
+
+
+.login-footer span{
+    display:block;
+
+    margin-top:7px;
+
+    color:#98a2b3;
+
+    font-size:10px;
+
+    letter-spacing:.04em;
+}
+
+
+/* =========================================================
+   LOGIN RESPONSIVE
+========================================================= */
+
+@media(max-width:1050px){
+
+    .login-shell{
+        grid-template-columns:.9fr 1fr;
+    }
+
+    .login-cover{
+        padding:50px 46px 38px;
+    }
+
+    .running-text{
+        font-size:clamp(34px,4vw,48px);
+    }
+
+}
+
+
+/*
+   Menyesuaikan breakpoint utama CSS Anda: 840px
+*/
+
+@media(max-width:840px){
+
+    .login-shell{
+        grid-template-columns:1fr;
+    }
+
+    .login-cover{
+        display:none;
+    }
+
+    .login-panel{
+        min-height:100vh;
+
+        padding:36px 22px;
+    }
+
+    .mobile-logo{
+        width:78px;
+        height:78px;
+
+        display:grid;
+
+        place-items:center;
+
+        padding:8px;
+
+        margin:0 auto 30px;
+
+        border:1px solid var(--line);
+
+        border-radius:17px;
+
+        background:#fff;
+
+        box-shadow:var(--shadow);
+    }
+
+    .mobile-logo img{
+        display:block;
+
+        width:100%;
+        height:100%;
+
+        object-fit:contain;
+    }
+
+}
+
+
+@media(max-width:520px){
+
+    .login-panel{
+        align-items:start;
+
+        padding:40px 20px 30px;
+    }
+
+    .login-title{
+        font-size:28px;
+    }
+
+    .login-options{
+        gap:10px;
+    }
+
+    .login-footer p{
+        font-size:11px;
+    }
+
+    .login-footer span{
+        font-size:9px;
+    }
+
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media(prefers-reduced-motion:reduce){
+
+    .running-text{
+        padding-left:0;
+
+        animation:none;
+
+        white-space:normal;
+    }
+
+    .running-text-wrapper{
+        white-space:normal;
+    }
+
+}
+/* =========================================================
+   TRANSACTION PROOF / BUKTI TRANSAKSI
+========================================================= */
+
+.transaction-proof{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:28px 32px;
+}
+
+
+/* =========================================================
+   HEADER BUKTI
+========================================================= */
+
+.proof-header{
+    border-bottom:2px solid var(--navy2);
+    padding-bottom:18px;
+    margin-bottom:22px;
+}
+
+
+.proof-company{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+
+.proof-logo{
+    width:64px;
+    height:64px;
+
+    display:grid;
+    place-items:center;
+
+    flex:0 0 64px;
+}
+
+
+.proof-logo img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+
+.proof-company h1{
+    margin:0;
+
+    color:var(--navy2);
+
+    font-size:22px;
+
+    font-weight:800;
+
+    letter-spacing:.02em;
+}
+
+
+.proof-company p{
+    margin:4px 0 0;
+
+    color:var(--muted);
+
+    font-size:12px;
+}
+
+
+/* judul bukti */
+
+.proof-document-title{
+    text-align:center;
+
+    margin-top:25px;
+}
+
+
+.proof-document-title h2{
+    margin:0 0 7px;
+
+    font-size:20px;
+
+    color:var(--navy2);
+
+    font-weight:800;
+
+    letter-spacing:.06em;
+}
+
+
+.proof-number{
+    font-size:13px;
+
+    color:var(--muted);
+}
+
+
+.proof-number strong{
+    color:var(--ink);
+}
+
+
+/* =========================================================
+   INFORMASI TRANSAKSI
+========================================================= */
+
+.proof-info{
+    margin:20px 0 22px;
+}
+
+
+.proof-info table{
+    border-collapse:collapse;
+}
+
+
+.proof-info td{
+    padding:4px 0;
+
+    vertical-align:top;
+
+    font-size:13px;
+}
+
+
+.proof-info-label{
+    width:110px;
+
+    font-weight:650;
+
+    color:#344054;
+}
+
+
+.proof-colon{
+    width:20px;
+
+    text-align:center;
+}
+
+
+/* =========================================================
+   TABEL BARANG
+========================================================= */
+
+.proof-table-wrapper{
+    overflow-x:auto;
+}
+
+
+.proof-table{
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:5px;
+}
+
+
+.proof-table th{
+    padding:10px 12px;
+
+    border:1px solid #cfd5dd;
+
+    background:#f8fafc;
+
+    color:#344054;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    text-align:left;
+}
+
+
+.proof-table td{
+    padding:10px 12px;
+
+    border:1px solid #d9dee5;
+
+    font-size:13px;
+}
+
+
+.proof-table tbody tr:nth-child(even){
+    background:#fcfcfd;
+}
+
+
+/* =========================================================
+   KETERANGAN
+========================================================= */
+
+.proof-note{
+    margin-top:20px;
+
+    padding:14px 15px;
+
+    border:1px solid var(--line);
+
+    border-radius:9px;
+
+    background:#f8fafc;
+}
+
+
+.proof-note-title{
+    margin-bottom:6px;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    color:#475467;
+}
+
+
+.proof-note-content{
+    font-size:13px;
+
+    line-height:1.6;
+
+    color:var(--ink);
+}
+
+
+/* =========================================================
+   TANDA TANGAN
+========================================================= */
+
+.proof-signatures{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:80px;
+
+    margin-top:45px;
+
+    padding:0 25px;
+}
+
+
+.proof-signature{
+    text-align:center;
+}
+
+
+.proof-signature-title{
+    font-size:13px;
+
+    font-weight:650;
+
+    color:#344054;
+}
+
+
+.proof-signature-space{
+    height:80px;
+}
+
+
+.proof-signature-name{
+    font-size:13px;
+
+    color:var(--ink);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.proof-footer{
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    margin-top:40px;
+
+    padding-top:12px;
+
+    border-top:1px solid var(--line);
+
+    font-size:10px;
+
+    color:#98a2b3;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:700px){
+
+    .transaction-proof{
+        padding:20px;
+    }
+
+    .proof-company h1{
+        font-size:18px;
+    }
+
+    .proof-signatures{
+        grid-template-columns:1fr;
+
+        gap:35px;
+
+        padding:0;
+    }
+
+    .proof-signature-space{
+        height:60px;
+    }
+
+}
+
+
+/* =========================================================
+   PRINT
+========================================================= */
+
+@media print{
+
+    @page{
+        size:A4 portrait;
+        margin:14mm 15mm;
+    }
+
+
+    body{
+        background:#fff !important;
+
+        font-size:11pt;
+    }
+
+
+    .sidebar,
+    .topbar,
+    .no-print,
+    .btn,
+    .filters{
+        display:none !important;
+    }
+
+
+    .main{
+        margin:0 !important;
+    }
+
+
+    .page{
+        max-width:none !important;
+
+        padding:0 !important;
+
+        margin:0 !important;
+    }
+
+
+    .transaction-proof{
+        border:0 !important;
+
+        border-radius:0 !important;
+
+        box-shadow:none !important;
+
+        padding:0 !important;
+
+        width:100%;
+    }
+
+
+    .proof-header{
+        border-bottom:2px solid #000;
+    }
+
+
+    .proof-company h1,
+    .proof-document-title h2{
+        color:#000 !important;
+    }
+
+
+    .proof-company p,
+    .proof-number,
+    .proof-footer{
+        color:#333 !important;
+    }
+
+
+    .proof-table{
+        page-break-inside:auto;
+    }
+
+
+    .proof-table tr{
+        page-break-inside:avoid;
+
+        page-break-after:auto;
+    }
+
+
+    .proof-table thead{
+        display:table-header-group;
+    }
+
+
+    .proof-table th{
+        background:#fff !important;
+
+        color:#000 !important;
+
+        border:1px solid #000 !important;
+
+        padding:7px 8px;
+    }
+
+
+    .proof-table td{
+        border:1px solid #000 !important;
+
+        padding:7px 8px;
+    }
+
+
+    .proof-note{
+        background:#fff !important;
+
+        border:1px solid #000 !important;
+    }
+
+
+    .proof-signatures{
+        break-inside:avoid;
+        page-break-inside:avoid;
+    }
+
+
+    .proof-footer{
+        border-top:1px solid #999;
+    }
+
+}

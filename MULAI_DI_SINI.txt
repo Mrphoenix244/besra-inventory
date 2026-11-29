@@ -1,0 +1,41 @@
+BESRA INVENTORY - CARA PALING MUDAH
+===================================
+
+1. Pastikan AMPPS dan MySQL sedang aktif.
+2. Ekstrak folder aplikasi ke:
+
+   C:\BesraInventory
+
+   Hindari Desktop, OneDrive, dan Program Files.
+
+3. Klik dua kali:
+
+   SETUP_OTOMATIS.bat
+
+4. Ketika diminta, masukkan password ROOT MySQL AMPPS.
+   Password tidak terlihat saat diketik. Itu normal.
+
+5. Tunggu sampai muncul tulisan:
+
+   APLIKASI BERHASIL DISIAPKAN
+
+6. Aplikasi akan dibuka otomatis pada:
+
+   http://127.0.0.1:8000
+
+LOGIN ADMINISTRATOR
+-------------------
+Email    : admin@besra.test
+Password : Password123!
+
+PENGGUNAAN BERIKUTNYA
+---------------------
+Cukup klik dua kali:
+
+JALANKAN_APLIKASI.bat
+
+CATATAN
+-------
+- Jangan menutup jendela server selama aplikasi digunakan.
+- Ganti password contoh sebelum aplikasi digunakan untuk data sebenarnya.
+- Koreksi stok dilakukan melalui menu Stock Opname.

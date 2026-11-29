@@ -1,0 +1,9 @@
+@extends('layouts.app')
+@section('title','Detail Stock Opname')
+@section('content')
+<div class="page-head no-print"><div><h1 class="page-title">Detail Stock Opname</h1><p class="page-subtitle">{{ $opname['number'] }}</p></div><div class="actions"><button class="btn btn-primary" onclick="window.print()">Cetak / Simpan PDF</button><a class="btn btn-secondary" href="{{ route('stock-opnames.index') }}">← Kembali</a></div></div>
+<div class="print-only"><h1 class="page-title">PT BESRA UTAMA SINARAN</h1><p class="page-subtitle">Laporan Stock Opname</p></div>
+<div class="card"><div class="card-body"><div class="info-grid"><div class="info"><div class="info-label">Nomor</div><div class="info-value">{{ $opname['number'] }}</div></div><div class="info"><div class="info-label">Tanggal</div><div class="info-value">{{ $opname['date'] }}</div></div><div class="info"><div class="info-label">Petugas</div><div class="info-value">{{ $opname['user'] }}</div></div><div class="info"><div class="info-label">Jumlah Barang</div><div class="info-value">{{ count($opname['details']) }}</div></div></div>
+<div style="margin-top:22px" class="table-wrap"><table class="table"><thead><tr><th>Kode</th><th>Barang</th><th class="text-right">Stok Sistem</th><th class="text-right">Stok Fisik</th><th class="text-right">Selisih</th><th>Satuan</th></tr></thead><tbody>@foreach($opname['details'] as $r)<tr><td>{{ $r['code'] }}</td><td>{{ $r['name'] }}</td><td class="text-right">{{ $r['system'] }}</td><td class="text-right">{{ $r['physical'] }}</td><td class="text-right"><span class="badge {{ $r['difference']==0?'badge-green':'badge-amber' }}">{{ $r['difference']>0?'+':'' }}{{ $r['difference'] }}</span></td><td>{{ $r['unit'] }}</td></tr>@endforeach</tbody></table></div>
+@if($opname['note'])<div class="info" style="margin-top:18px"><div class="info-label">Keterangan</div><div class="info-value">{{ $opname['note'] }}</div></div>@endif</div></div>
+@endsection
